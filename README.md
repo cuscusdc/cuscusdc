@@ -1,5 +1,9 @@
 ![banner](banner.svg)
 
+<img src="https://avatars.githubusercontent.com/u/135403753?v=4" width="100" height="100" style="border-radius:50%;margin:16px 0;"/>
+
+Desenvolvedor interessado em Rust, Slint, HTML, CSS e JavaScript.
+
 ## Destaques
 
 - [kazzu](https://github.com/cuscusdc/kazzu) — app de música em Rust
