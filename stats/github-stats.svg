@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="140" viewBox="0 0 480 140">
+  <rect width="480" height="140" fill="#282828" rx="8"/>
+  <text x="20" y="40" font-family="SF Pro Text, -apple-system, system-ui, sans-serif" font-size="16" font-weight="600" fill="#ebdbb2">Estatísticas</text>
+  <text x="20" y="70" font-family="SF Pro Text, -apple-system, system-ui, sans-serif" font-size="14" fill="#a89984">Repositórios públicos</text>
+  <text x="20" y="95" font-family="SF Pro Text, -apple-system, system-ui, sans-serif" font-size="24" font-weight="700" fill="#fabd2f">4</text>
+  <text x="160" y="70" font-family="SF Pro Text, -apple-system, system-ui, sans-serif" font-size="14" fill="#a89984">Estrelas</text>
+  <text x="160" y="95" font-family="SF Pro Text, -apple-system, system-ui, sans-serif" font-size="24" font-weight="700" fill="#fabd2f">1</text>
+  <text x="300" y="70" font-family="SF Pro Text, -apple-system, system-ui, sans-serif" font-size="14" fill="#a89984">Forks</text>
+  <text x="300" y="95" font-family="SF Pro Text, -apple-system, system-ui, sans-serif" font-size="24" font-weight="700" fill="#fabd2f">0</text>
+</svg>

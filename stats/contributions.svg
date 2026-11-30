@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="140" viewBox="0 0 480 140">
+  <rect width="480" height="140" fill="#282828" rx="8"/>
+  <text x="20" y="40" font-family="SF Pro Text, -apple-system, system-ui, sans-serif" font-size="16" font-weight="600" fill="#ebdbb2">Contribuições</text>
+  <text x="20" y="75" font-family="SF Pro Text, -apple-system, system-ui, sans-serif" font-size="14" fill="#a89984">Total de commits (ano)</text>
+  <text x="20" y="100" font-family="SF Pro Text, -apple-system, system-ui, sans-serif" font-size="24" font-weight="700" fill="#fabd2f">14</text>
+</svg>
