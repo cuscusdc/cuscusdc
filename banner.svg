@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1d2021"/>
+      <stop offset="100%" stop-color="#282828"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#fabd2f"/>
+      <stop offset="100%" stop-color="#d3862b"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="300" fill="url(#bg)"/>
+  <circle cx="240" cy="150" r="120" fill="none" stroke="#fabd2f" stroke-width="2" opacity="0.15"/>
+  <circle cx="960" cy="150" r="80" fill="none" stroke="#fabd2f" stroke-width="2" opacity="0.1"/>
+  <text x="600" y="160" font-family="SF Pro Text, -apple-system, system-ui, sans-serif" font-size="56" font-weight="600" fill="#fabd2f" text-anchor="middle" letter-spacing="4">cuscusdc</text>
+  <text x="600" y="210" font-family="SF Pro Text, -apple-system, system-ui, sans-serif" font-size="16" font-weight="400" fill="#a89984" text-anchor="middle" letter-spacing="2">rust  slint  html  css  js</text>
+</svg>

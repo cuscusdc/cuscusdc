@@ -1,0 +1,39 @@
+name: Atualizar estatísticas
+
+on:
+  schedule:
+    - cron: '0 9 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-stats:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repositório
+        uses: actions/checkout@v4
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fetch-depth: 0
+
+      - name: Instalar dependências
+        run: sudo apt-get update -y && sudo apt-get install -y jq curl
+
+      - name: Gerar estatísticas
+        run: bash scripts/generate-stats.sh
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Commit e push das atualizações
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add stats/
+          if git diff --cached --quiet; then
+            echo "Sem alterações para commitar."
+            exit 0
+          fi
+          git commit -m "Atualizar estatísticas do perfil [skip ci]"
+          git push
