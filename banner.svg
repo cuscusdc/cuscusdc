@@ -1,17 +1,39 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
   <defs>
-    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#1d2021"/>
-      <stop offset="100%" stop-color="#282828"/>
+    <linearGradient id="glassBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1a1a1a" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#232323" stop-opacity="0.85"/>
+    </linearGradient>
+    <linearGradient id="glassHighlight" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#fabd2f" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#fabd2f" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#fabd2f" stop-opacity="0"/>
     </linearGradient>
     <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#fabd2f"/>
       <stop offset="100%" stop-color="#d3862b"/>
     </linearGradient>
+    <filter id="softShadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="12" result="blur"/>
+      <feOffset in="blur" dx="0" dy="6" result="offsetBlur"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.25"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode in="offsetBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
   </defs>
-  <rect width="1200" height="300" fill="url(#bg)"/>
-  <circle cx="240" cy="150" r="120" fill="none" stroke="#fabd2f" stroke-width="2" opacity="0.15"/>
-  <circle cx="960" cy="150" r="80" fill="none" stroke="#fabd2f" stroke-width="2" opacity="0.1"/>
-  <text x="600" y="160" font-family="SF Pro Text, -apple-system, system-ui, sans-serif" font-size="56" font-weight="600" fill="#fabd2f" text-anchor="middle" letter-spacing="4">cuscusdc</text>
-  <text x="600" y="210" font-family="SF Pro Text, -apple-system, system-ui, sans-serif" font-size="16" font-weight="400" fill="#a89984" text-anchor="middle" letter-spacing="2">rust  slint  html  css  js</text>
+
+  <rect width="1200" height="300" fill="#0f0f0f"/>
+
+  <rect x="60" y="40" width="1080" height="220" rx="24" fill="url(#glassBg)" stroke="rgba(250,189,47,0.18)" stroke-width="1"/>
+  <rect x="60" y="40" width="1080" height="1" fill="url(#glassHighlight)"/>
+
+  <circle cx="240" cy="150" r="110" fill="none" stroke="rgba(250,189,47,0.12)" stroke-width="1.5"/>
+  <circle cx="960" cy="150" r="70" fill="none" stroke="rgba(250,189,47,0.08)" stroke-width="1.5"/>
+
+  <text x="600" y="162" font-family="SF Pro Text, -apple-system, BlinkMacSystemFont, system-ui, sans-serif" font-size="64" font-weight="600" fill="#fabd2f" text-anchor="middle" letter-spacing="6">cuscusdc</text>
+  <text x="600" y="212" font-family="SF Pro Text, -apple-system, BlinkMacSystemFont, system-ui, sans-serif" font-size="15" font-weight="400" fill="#a89984" text-anchor="middle" letter-spacing="3">rust  slint  html  css  js</text>
 </svg>
